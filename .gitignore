@@ -1,0 +1,15 @@
+# Environment variables
+.env
+*.pyc
+__pycache__/
+.vscode/
+.streamlit/
+*.log
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Conversation exports
+conversation_*.json
